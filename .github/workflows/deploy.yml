@@ -20,7 +20,7 @@ jobs:
         run: |
           mkdir _site
           cp index.html _site/index.html
-          cp privacy.html _site/privacy.html
+          cp privacy.html _site/privacy.html && cp terms.html _site/terms.html
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
