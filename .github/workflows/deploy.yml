@@ -16,11 +16,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Prepare support page
+      - name: Prepare site
         run: |
           mkdir _site
           cp index.html _site/index.html
-      
+          cp privacy.html _site/privacy.html
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -39,4 +40,3 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-
